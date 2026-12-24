@@ -1668,6 +1668,61 @@ h4{
     font-size: 24px;
   }
 }
+/* ============================================
+   TEAM PAGE – TERM TABS & GROUP PHOTOS
+   ============================================ */
+
+.term-tabs .nav-link {
+  color: #111;
+  border: 2px solid var(--primary-color);
+  margin: 0 8px;
+  padding: 10px 26px;
+  border-radius: 30px;
+  font-family: 'Playfair Display', serif;
+  font-weight: 600;
+  font-size: 15px;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+}
+
+.term-tabs .nav-link::after {
+  display: none; /* overrides the navbar underline animation on .nav-link */
+}
+
+.term-tabs .nav-link:hover {
+  background-color: rgba(255, 179, 0, 0.12);
+  color: #000;
+  transform: translateY(-2px);
+}
+
+.term-tabs .nav-link.active {
+  background-color: var(--primary-color);
+  color: #000;
+  border-color: var(--primary-color);
+}
+
+/* Group Photo Frame (Secretariat & OC) */
+.team-group-photo {
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+  border-top: 4px solid var(--primary-color);
+  background-color: #fff;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.team-group-photo:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.15);
+}
+
+.team-group-photo img {
+  width: 100%;
+  height: auto;
+  max-height: 500px;
+  object-fit: cover;
+  display: block;
+}
 
 
 
